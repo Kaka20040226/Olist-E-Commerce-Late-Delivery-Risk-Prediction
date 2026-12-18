@@ -1,0 +1,4 @@
+﻿split,purchase_start,purchase_end_exclusive,actual_delivery_cutoff_exclusive,candidates,orders,immature_removed,late,late_rate,first_purchase,last_purchase,data_version
+train,,2018-03-02,2018-04-01,57585,57184,401,3469,0.06066382204812535,2016-09-15 12:16:38,2018-03-01 23:48:49,v5-merge-first
+valid,2018-04-01,2018-06-01,2018-07-01,13547,13519,28,728,0.053850136844441156,2018-04-01 00:11:32,2018-05-31 23:51:24,v5-merge-first
+test,2018-07-01,,,12507,12507,0,601,0.04805309026944911,2018-07-01 00:25:07,2018-08-29 15:00:37,v5-merge-first

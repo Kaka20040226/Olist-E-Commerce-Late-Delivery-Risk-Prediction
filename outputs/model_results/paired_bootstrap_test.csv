@@ -1,0 +1,13 @@
+﻿method,metric,replicates,lo,hi,data_version
+paired_7day_blocks,CatBoost AP,2000,0.06726692395492208,0.15873391299475606,v5-merge-first
+paired_7day_blocks,LR AP,2000,0.04480257244807146,0.08252186230321527,v5-merge-first
+paired_7day_blocks,AP difference,2000,0.016578942563884255,0.07804236883571976,v5-merge-first
+paired_7day_blocks,CatBoost ROC-AUC,2000,0.650527988375799,0.7579824857212578,v5-merge-first
+paired_7day_blocks,LR ROC-AUC,2000,0.5571850303928013,0.6297759352585238,v5-merge-first
+paired_7day_blocks,ROC-AUC difference,2000,0.062442073548721624,0.1794294612974913,v5-merge-first
+paired_order,CatBoost AP,2000,0.1029322677027434,0.13160859330218289,v5-merge-first
+paired_order,LR AP,2000,0.05803233614100403,0.0778428537181272,v5-merge-first
+paired_order,AP difference,2000,0.037839721578812685,0.06174082385802788,v5-merge-first
+paired_order,CatBoost ROC-AUC,2000,0.7051703806471575,0.7481485324073736,v5-merge-first
+paired_order,LR ROC-AUC,2000,0.57093417701446,0.6152228569069401,v5-merge-first
+paired_order,ROC-AUC difference,2000,0.11267209633304585,0.15533229132314894,v5-merge-first

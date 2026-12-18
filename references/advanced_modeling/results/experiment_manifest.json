@@ -1,0 +1,57 @@
+{
+  "selected_model": "CatBoost",
+  "models": [
+    "Logistic Regression",
+    "DecisionTree",
+    "RandomForest",
+    "XGBoost",
+    "LightGBM",
+    "CatBoost",
+    "AdaBoost",
+    "MLP Neural Network"
+  ],
+  "selection_metric": "validation Average Precision (AP)",
+  "seed": 42,
+  "cv_choices": {
+    "Logistic Regression": 0,
+    "DecisionTree": 1,
+    "RandomForest": 0,
+    "XGBoost": 2,
+    "LightGBM": 1,
+    "CatBoost": 0,
+    "AdaBoost": 0,
+    "MLP Neural Network": 0
+  },
+  "feature_engineering": "promise_days(estimated-purchase, known at order time) + IBGE5 macro regions + log1p transforms",
+  "promise_source": "data/raw/olist_orders_dataset.csv",
+  "xgboost_version": "3.4.1",
+  "sklearn_version": "1.9.1",
+  "lightgbm_version": "4.7.0",
+  "catboost_version": "1.2.10",
+  "train_rows": 57184,
+  "valid_rows": 13519,
+  "split_strategy": "label availability + isolation gap",
+  "isolation_days": 30,
+  "split_boundaries": {
+    "train": {
+      "purchase_start": null,
+      "purchase_end": "2018-03-02",
+      "label_cutoff": "2018-04-01"
+    },
+    "valid": {
+      "purchase_start": "2018-04-01",
+      "purchase_end": "2018-06-01",
+      "label_cutoff": "2018-07-01"
+    },
+    "test": {
+      "purchase_start": "2018-07-01",
+      "purchase_end": null,
+      "label_cutoff": null
+    }
+  },
+  "split_audit_file": "split_audit.csv",
+  "input_hashes": {
+    "modeling_dataset.csv": "096b24eb2ba3d1100b2b3d3a9643ad5c419904503336cdc181f6690488bd1560",
+    "olist_orders_dataset.csv": "8df58ef3d2d7e9944010f7beecd9b75367f5588ec6e3c91cec19ae3345ef9ecf"
+  }
+}

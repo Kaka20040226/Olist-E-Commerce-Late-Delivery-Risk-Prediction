@@ -1,0 +1,4 @@
+Split,Purchase_start,Purchase_end,Label_cutoff,Candidates,Kept,Dropped_unmatured,Late_rate_date_label,Late_rate_timestamp_label
+train,,2018-03-02,2018-04-01,57585,57184,401,0.06066382204812535,0.07138360380526021
+valid,2018-04-01,2018-06-01,2018-07-01,13547,13519,28,0.053850136844441156,0.06620312153265774
+test,2018-07-01,,NOT_USED,12507,12507,0,,

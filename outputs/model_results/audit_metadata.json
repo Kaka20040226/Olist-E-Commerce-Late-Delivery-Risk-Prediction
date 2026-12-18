@@ -1,0 +1,54 @@
+{
+  "eligible": 96470,
+  "late": 6534,
+  "same_day_timestamp_late": 1292,
+  "gap_orders": 12831,
+  "new_exports_match_training_order": true,
+  "data_version": "v5-merge-first",
+  "modeling_dataset_sha256": "fe327af6cca5fb5be4ad3d02714b100e523ce6d007d1d1337539b0397d3f70fa",
+  "olist_orders_dataset_sha256": "8df58ef3d2d7e9944010f7beecd9b75367f5588ec6e3c91cec19ae3345ef9ecf",
+  "split_input_sha256": {
+    "train": "64917d91e3e035018efbd5ece7d680b478f5b30fe5c4fe81a5d3617853575687",
+    "valid": "497a1a1e9358697f4b45b2a715563e0c728b3f62fb5fa61b543b758ad50d388b",
+    "test": "a5f93b73a8832983e177f76b26d0cd7bf662aecf205ca7ff6dadfb44357c87bb"
+  },
+  "historical_modeling_dataset_sha256": "096b24eb2ba3d1100b2b3d3a9643ad5c419904503336cdc181f6690488bd1560",
+  "source_cv_choices": {
+    "Logistic Regression": 0,
+    "DecisionTree": 1,
+    "RandomForest": 0,
+    "XGBoost": 2,
+    "LightGBM": 1,
+    "CatBoost": 0,
+    "AdaBoost": 0,
+    "MLP Neural Network": 0
+  },
+  "selected_model": "CatBoost",
+  "thresholds": {
+    "Logistic Regression": 0.81,
+    "DecisionTree": 0.8,
+    "RandomForest": 0.57,
+    "XGBoost": 0.5,
+    "LightGBM": 0.15,
+    "CatBoost": 0.13,
+    "AdaBoost": 0.14,
+    "MLP Neural Network": 0.16
+  },
+  "threshold_selection": "validation F1, grid 0.01 to 0.99, smallest threshold on ties",
+  "bootstrap_seed": 42,
+  "bootstrap_replicates_requested": 2000,
+  "validation_prior": 0.053850136844441156,
+  "test_brier_validation_prior": 0.045777596533997905,
+  "software": {
+    "catboost": "1.2.10",
+    "lightgbm": "4.7.0",
+    "xgboost": "3.4.1",
+    "scikit-learn": "1.9.1",
+    "pandas": "2.3.3",
+    "numpy": "2.3.5"
+  },
+  "prediction_sha256": {
+    "validation_predictions.csv": "01d2f728f5705ecc8f61b61fd1b6f6b53bbc2a8bbbef5efac7c30b98030afb82",
+    "test_predictions.csv": "896c3c729226b3d64b3c280231ae73edd0ed1513db28181e982c2522b2c2164d"
+  }
+}
